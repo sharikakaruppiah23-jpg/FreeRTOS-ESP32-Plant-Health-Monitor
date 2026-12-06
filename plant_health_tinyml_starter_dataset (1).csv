@@ -1,0 +1,301 @@
+temperature,humidity,soil_moisture,light_intensity,status
+28.1,40.7,20,3635,Critical
+31.3,55.7,87,2217,Healthy
+27.1,40.4,5,563,Critical
+31.0,50.5,8,1390,Critical
+29.7,51.0,68,3766,Healthy
+22.8,35.9,98,548,Healthy
+23.7,56.1,89,1208,Healthy
+29.0,54.3,26,3858,Critical
+30.9,32.0,39,1133,Needs Water
+28.8,54.9,52,1842,Needs Water
+22.4,71.0,56,3219,Needs Water
+24.8,71.3,46,867,Needs Water
+31.1,64.7,50,3304,Needs Water
+27.1,36.6,96,733,Healthy
+27.1,47.9,27,1546,Critical
+27.0,39.0,98,2930,Healthy
+30.5,42.7,5,1044,Critical
+31.8,62.3,34,1817,Needs Water
+31.6,65.0,79,1430,Healthy
+27.3,66.1,34,680,Needs Water
+20.4,55.0,100,1305,Healthy
+31.8,46.3,29,2612,Critical
+23.8,66.0,22,3346,Critical
+20.6,56.8,5,1456,Critical
+29.8,34.7,100,3111,Healthy
+26.2,63.2,46,1762,Needs Water
+21.2,39.2,25,3294,Critical
+29.2,42.2,52,3645,Needs Water
+25.7,55.4,78,2840,Healthy
+21.0,64.0,56,1874,Needs Water
+21.4,68.3,56,3830,Needs Water
+25.6,36.8,31,2018,Needs Water
+26.7,67.8,58,3962,Needs Water
+25.5,65.3,41,3931,Needs Water
+23.5,59.8,95,1485,Healthy
+25.0,46.8,91,2611,Healthy
+26.7,66.1,19,796,Critical
+31.2,49.7,59,1017,Needs Water
+31.5,74.8,45,1777,Needs Water
+21.1,35.3,85,1766,Healthy
+29.4,67.9,12,2010,Critical
+23.9,40.9,15,1411,Critical
+21.7,61.2,7,941,Critical
+31.5,51.7,72,579,Healthy
+24.6,43.0,78,3317,Healthy
+21.4,31.0,84,1037,Healthy
+21.6,55.9,23,1928,Critical
+22.5,53.6,40,537,Needs Water
+21.9,52.5,88,2117,Healthy
+21.1,62.5,74,579,Healthy
+27.6,64.1,95,3397,Healthy
+31.6,44.7,97,3107,Healthy
+29.8,70.6,17,2861,Critical
+24.4,46.5,48,1314,Needs Water
+28.5,63.2,19,3038,Critical
+20.2,74.7,7,514,Critical
+30.1,58.7,38,1353,Needs Water
+27.8,73.0,9,856,Critical
+31.8,50.9,28,2214,Critical
+23.5,50.6,52,3389,Needs Water
+21.3,74.9,52,3235,Needs Water
+25.7,48.8,31,989,Needs Water
+21.1,70.0,12,1928,Critical
+22.8,32.6,100,3487,Healthy
+29.4,59.9,66,2450,Healthy
+22.0,42.8,97,3724,Healthy
+30.6,38.4,3,1462,Critical
+23.6,58.4,67,1833,Healthy
+29.0,45.6,24,3068,Critical
+20.4,30.2,38,2797,Needs Water
+22.9,44.5,0,1548,Critical
+21.4,63.0,13,3534,Critical
+31.0,52.4,1,1873,Critical
+27.6,48.5,54,2639,Needs Water
+28.5,74.1,30,1447,Needs Water
+22.6,48.6,3,2603,Critical
+21.7,34.7,68,1654,Healthy
+31.1,52.7,47,3603,Needs Water
+26.8,55.8,35,1099,Needs Water
+24.0,37.8,32,1482,Needs Water
+20.6,46.8,98,1957,Healthy
+29.6,40.5,72,3403,Healthy
+23.0,40.6,71,2089,Healthy
+30.3,64.1,82,1118,Healthy
+21.1,38.3,42,1106,Needs Water
+25.2,67.5,83,2845,Healthy
+21.1,73.9,64,2941,Healthy
+30.2,57.9,14,516,Critical
+20.5,65.0,0,933,Critical
+27.6,43.0,47,2365,Needs Water
+29.4,50.7,79,2968,Healthy
+21.3,60.3,73,2439,Healthy
+26.0,36.5,73,3902,Healthy
+24.8,60.5,5,2437,Critical
+28.4,59.2,40,2480,Needs Water
+23.8,65.4,48,2784,Needs Water
+31.1,34.5,65,681,Healthy
+20.9,31.3,19,1612,Critical
+27.9,48.8,52,807,Needs Water
+24.2,68.4,12,3485,Critical
+20.4,48.8,48,1609,Needs Water
+22.6,56.5,34,1931,Needs Water
+21.0,51.9,79,3240,Healthy
+21.7,71.3,18,665,Critical
+23.6,71.3,39,2048,Needs Water
+28.6,64.8,27,2864,Critical
+21.2,31.8,28,3860,Critical
+20.6,34.9,1,1804,Critical
+21.2,67.5,98,2333,Healthy
+21.7,50.2,54,3967,Needs Water
+23.2,44.9,82,2157,Healthy
+24.4,54.3,49,703,Needs Water
+23.7,49.3,59,1473,Needs Water
+20.5,49.6,68,1076,Healthy
+21.1,57.7,52,2565,Needs Water
+25.9,35.2,46,3431,Needs Water
+25.0,30.1,14,1879,Critical
+27.0,68.3,43,3684,Needs Water
+27.3,69.0,74,2358,Healthy
+30.1,51.7,57,1684,Needs Water
+29.9,50.0,92,2754,Healthy
+27.6,68.3,46,3108,Needs Water
+29.9,31.7,7,3737,Critical
+20.7,57.7,53,2641,Needs Water
+25.7,74.8,19,2034,Critical
+26.9,36.5,37,2728,Needs Water
+30.7,53.3,94,3618,Healthy
+22.1,45.2,49,2708,Needs Water
+30.1,32.5,31,752,Needs Water
+23.8,32.3,7,2306,Critical
+25.0,53.2,21,3942,Critical
+25.2,31.6,23,2295,Critical
+21.5,71.7,94,958,Healthy
+20.2,37.4,22,1713,Critical
+31.6,65.2,15,3023,Critical
+32.0,43.3,12,3326,Critical
+28.0,67.6,3,1531,Critical
+25.9,45.0,3,2279,Critical
+20.2,34.9,86,3247,Healthy
+27.2,35.4,51,1037,Needs Water
+28.5,36.8,14,2113,Critical
+23.8,37.1,54,1775,Needs Water
+28.4,56.8,5,3992,Critical
+30.6,61.9,30,648,Needs Water
+23.6,52.0,64,1891,Healthy
+27.1,59.4,29,3098,Critical
+30.8,36.3,75,3392,Healthy
+28.2,45.3,9,1070,Critical
+23.0,57.5,25,3559,Critical
+20.8,50.5,1,1361,Critical
+20.3,74.1,12,3103,Critical
+20.2,50.4,10,1207,Critical
+22.9,36.4,56,601,Needs Water
+27.1,68.2,2,2492,Critical
+29.3,68.5,13,1069,Critical
+30.1,31.8,56,2944,Needs Water
+30.7,56.7,24,1610,Critical
+27.8,69.0,98,1991,Healthy
+24.7,58.8,34,2969,Needs Water
+26.1,69.4,94,1613,Healthy
+25.4,42.3,71,3009,Healthy
+24.9,57.1,17,2534,Critical
+27.2,69.4,90,1127,Healthy
+22.1,39.0,10,3866,Critical
+30.2,52.7,46,3190,Needs Water
+28.1,45.0,58,3210,Needs Water
+23.7,36.5,68,3387,Healthy
+25.6,38.9,17,3774,Critical
+30.4,30.1,8,892,Critical
+26.7,32.9,79,1295,Healthy
+25.3,31.0,82,2322,Healthy
+20.1,53.2,7,3504,Critical
+28.2,36.7,19,1882,Critical
+24.7,35.9,10,1820,Critical
+23.7,60.9,43,3203,Needs Water
+23.7,65.0,62,1187,Healthy
+24.1,62.3,20,796,Critical
+22.0,67.6,44,1073,Needs Water
+28.6,69.9,29,1820,Critical
+28.4,50.1,98,1033,Healthy
+22.8,58.0,11,671,Critical
+20.4,48.1,7,2871,Critical
+21.6,73.1,46,3776,Needs Water
+28.9,30.7,52,1598,Needs Water
+22.7,55.8,44,2159,Needs Water
+21.5,52.7,44,1206,Needs Water
+32.0,60.0,31,872,Needs Water
+23.0,55.7,96,1328,Healthy
+29.4,51.6,59,3777,Needs Water
+24.9,65.7,9,3923,Critical
+27.6,54.9,64,3178,Healthy
+31.8,57.9,46,2718,Needs Water
+30.0,66.4,82,1798,Healthy
+21.7,35.2,81,2491,Healthy
+23.9,54.1,56,2183,Needs Water
+21.9,60.7,80,653,Healthy
+21.6,57.6,45,3513,Needs Water
+21.1,70.4,34,2776,Needs Water
+29.5,65.3,1,2465,Critical
+30.8,50.5,64,837,Healthy
+25.7,40.2,79,954,Healthy
+28.2,40.3,27,2180,Critical
+21.5,56.5,57,2730,Needs Water
+23.3,61.6,47,525,Needs Water
+21.7,39.0,70,2889,Healthy
+29.4,58.9,73,3307,Healthy
+20.5,52.2,91,1955,Healthy
+30.8,40.6,29,1496,Critical
+25.3,68.6,64,3209,Healthy
+28.8,69.5,10,2144,Critical
+21.4,36.0,58,2160,Needs Water
+31.2,40.8,76,1418,Healthy
+30.3,50.8,40,2300,Needs Water
+26.1,48.2,34,1019,Needs Water
+27.9,62.7,65,1484,Healthy
+29.4,55.6,19,3059,Critical
+22.2,53.5,14,1207,Critical
+22.3,31.4,2,532,Critical
+22.6,48.4,74,2028,Healthy
+23.6,56.0,37,3812,Needs Water
+21.5,52.8,61,2872,Healthy
+31.5,42.9,81,2820,Healthy
+27.8,66.2,59,3470,Needs Water
+28.0,64.3,47,2772,Needs Water
+26.8,64.1,15,3040,Critical
+26.3,64.4,44,2131,Needs Water
+22.4,61.3,35,3072,Needs Water
+25.9,57.0,58,3298,Needs Water
+23.6,31.4,64,2457,Healthy
+26.0,53.9,41,1692,Needs Water
+27.8,33.8,66,2544,Healthy
+20.3,55.0,99,3737,Healthy
+25.6,38.5,97,1796,Healthy
+30.8,74.1,94,3453,Healthy
+28.6,63.3,95,3315,Healthy
+28.8,38.7,43,1043,Needs Water
+29.6,53.4,28,543,Critical
+30.8,69.0,13,866,Critical
+29.1,70.6,26,2171,Critical
+23.5,52.1,49,1315,Needs Water
+24.1,48.9,28,2721,Critical
+24.6,60.9,52,1646,Needs Water
+26.2,63.4,19,1827,Critical
+31.8,43.0,12,3895,Critical
+22.2,55.3,8,3257,Critical
+21.6,54.1,49,3227,Needs Water
+31.6,70.2,89,1741,Healthy
+27.1,65.2,35,3303,Needs Water
+31.6,56.8,90,1967,Healthy
+28.7,33.8,49,832,Needs Water
+25.2,58.2,80,3018,Healthy
+31.4,41.4,60,3283,Needs Water
+20.3,71.7,39,1170,Needs Water
+29.4,59.9,93,525,Healthy
+25.2,58.2,40,2422,Needs Water
+22.0,71.6,68,2557,Healthy
+20.1,50.4,31,2902,Needs Water
+26.1,74.6,1,1105,Critical
+23.7,67.5,86,2951,Healthy
+29.6,44.2,52,2321,Needs Water
+26.6,59.4,24,2040,Critical
+23.7,56.9,51,2069,Needs Water
+24.4,33.0,10,970,Critical
+30.9,53.8,16,1639,Critical
+22.1,32.4,89,693,Healthy
+30.2,32.6,59,1335,Needs Water
+20.5,38.2,92,3479,Healthy
+27.4,40.9,4,887,Critical
+27.8,72.3,46,2949,Needs Water
+28.2,47.7,78,2569,Healthy
+21.4,35.3,34,3760,Needs Water
+25.9,33.8,60,2553,Needs Water
+30.0,36.9,62,929,Healthy
+31.2,32.2,22,1657,Critical
+30.3,46.8,43,3395,Needs Water
+22.5,43.6,26,2944,Critical
+24.6,32.7,25,890,Critical
+21.3,36.3,66,2719,Healthy
+22.3,51.0,88,3225,Healthy
+21.3,71.2,98,3191,Healthy
+21.1,63.6,77,1808,Healthy
+30.9,61.5,74,3867,Healthy
+22.9,34.5,0,3843,Critical
+31.4,71.2,37,1539,Needs Water
+27.7,42.0,54,1848,Needs Water
+23.1,72.1,85,2303,Healthy
+30.6,42.5,14,3138,Critical
+24.2,56.6,100,2534,Healthy
+26.4,58.0,2,3582,Critical
+28.9,66.0,0,3529,Critical
+23.4,67.7,31,3578,Needs Water
+29.4,35.8,90,3164,Healthy
+24.4,71.7,94,2076,Healthy
+29.3,59.8,79,1606,Healthy
+31.4,43.1,99,1610,Healthy
+23.8,57.4,18,1881,Critical
+29.8,37.5,77,1922,Healthy
+30.7,63.7,99,3974,Healthy
+21.5,70.4,17,2546,Critical
+31.0,39.5,27,3507,Critical
